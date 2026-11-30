@@ -1,28 +1,39 @@
 # Hey there 👋
 
-I'm **Prince Ekpinse** — a 20-year-old **Full-Stack Developer** from **Benin 🇧🇯**, with a strong focus on frontend development and a passion for building fast, clean, and useful digital products.
+I'm **Prince Ekpinse**, a 20-year-old **Full-Stack Developer** from **Benin 🇧🇯**, currently working in **Product & Data Operations at [Djolio](https://djolio.com)**, Benin's online marketplace.
+
+I build fast, clean and useful digital products, with a strong focus on frontend development and a growing focus on data.
 
 I mainly work with **React.js, Next.js, TypeScript, and Tailwind CSS** on the frontend, while also building backend services with **Node.js, Express, Python, and FastAPI**.
-
-I'm also exploring **mobile development with React Native** and continuously improving my understanding of databases, APIs, and software architecture.
 
 I'm a curious and proactive builder.  
 I learn by building, experimenting, breaking things, fixing them, and shipping.
 
 ---
 
+## 💼 Currently
+
+**Product & Data Operations @ [Djolio](https://djolio.com)**, the marketplace of Benin 🇧🇯
+
+- Working at the intersection of **product, data and operations** on a live e-commerce platform
+- Turning marketplace data into **dashboards and insights** that help the team make decisions
+- Improving product flows and internal tools used by buyers, sellers and the operations team
+- Using **AI-assisted development** to ship internal tooling faster
+
+---
+
 ## About Me
 
 - Full-Stack Developer with a strong frontend focus
+- Product & Data Operations at **Djolio**
 - Building web applications with **React, Next.js & TypeScript**
 - Building REST APIs with **Python & FastAPI**
 - Working with **Node.js & Express**
 - Exploring **React Native** for mobile development
-- Working with **MySQL & PostgreSQL**
-- Integrating and building **REST APIs**
+- Working with **SQL, MySQL & PostgreSQL**
 - Learning through real projects rather than tutorials alone
 - Interested in African tech, startups and building products that solve real problems
-- Open to practical projects, collaborations, internships and open-source contributions
+- Open to practical projects, collaborations and open-source contributions
 
 ---
 
@@ -32,19 +43,19 @@ I'm particularly interested in building complete products from idea to implement
 
 That means going beyond the interface:
 
-**UI → Frontend → API → Database → Deployment**
+**UI → Frontend → API → Database → Data → Deployment**
 
 Some of the things I've worked on include:
 
 - E-commerce platforms
-- Dashboards
+- Dashboards & BI
 - Payment-related products
 - Mobile applications
 - REST APIs
 - Developer tools
 - Productivity applications
 
-I'm currently also exploring the **Data Engineering** side of software development and learning more about data workflows, SQL and modern data tools.
+Through my role at Djolio, I'm going deeper into the **data side** of software: data workflows, SQL, analytics and modern data tools.
 
 ---
 
@@ -130,9 +141,10 @@ A dashboard for managing school class timetables.
   <img src="https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white" />
 </p>
 
-### Databases & Tools
+### Data, Databases & Tools
 
 <p>
+  <img src="https://img.shields.io/badge/SQL-%23336791.svg?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
@@ -180,4 +192,4 @@ Feel free to open an issue, start a discussion or reach out directly.
 
 **Thanks for stopping by!**
 
-**Let's build something useful together. **
+**Let's build something useful together.**
