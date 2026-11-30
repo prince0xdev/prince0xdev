@@ -11,7 +11,7 @@ I learn by building, experimenting, breaking things, fixing them, and shipping.
 
 ---
 
-## 💼 Currently
+## Currently
 
 **Product & Data Operations @ [Djolio](https://djolio.com)**, the marketplace of Benin 🇧🇯
 
